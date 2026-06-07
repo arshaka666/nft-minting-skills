@@ -22,4 +22,4 @@ Before relaying a pass, always re-query `getGateCollections()` live. Do not assu
 
 - Primary -> W21 pass transfer: `0x6a2a7d04983410523d6d3b627803dc17e6bc26ca2f9f0af899b1e294c33c886e`, receipt status 1.
 - W21 -> Primary return transfer: `0xedb87135a4a20a5cd44591f59b2c16cfdc97216b69cc1193f255ccd62a3c71a7`, receipt status 1.
-- Final verification: owner of token `2670` returned to primary `0xC8dfd49B0ea3b7A1F4a1f40881588DE21c38244c`, primary gate balance 1, W21 gate balance 0.
+- Final verification: owner of token `2670` returned to primary `0xprimary...wallet`, primary gate balance 1, W21 gate balance 0.

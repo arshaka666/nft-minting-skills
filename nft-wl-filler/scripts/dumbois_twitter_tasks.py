@@ -94,7 +94,7 @@ def do_comment(page, text):
 def main():
     parser = argparse.ArgumentParser(description="Dumbois Twitter tasks")
     parser.add_argument("--tokens", default="twitter_tokens.yaml", help="YAML file with auth_token and ct0")
-    parser.add_argument("--comment", default="I am Dumb @ArsKhafid @livcreamn #dumbois", help="Comment text")
+    parser.add_argument("--comment", default="GM! @friend1 @friend2 #projectname", help="Comment text")
     args = parser.parse_args()
     
     with open(args.tokens) as f:

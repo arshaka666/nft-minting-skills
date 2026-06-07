@@ -74,14 +74,14 @@ def get_token_ids_from_tx(tx_hash: str, target_wallet: str = None):
 
 # Usage
 tx_hash = "0x315d83db..."
-tokens = get_token_ids_from_tx(tx_hash, "0x6ee5337214d9D943f3A2E3617030Df2609833468")
+tokens = get_token_ids_from_tx(tx_hash, "0xabcd...1234")
 for t in tokens:
     print(f"Token ID: {t['token_id']} → {t['receiver'][:10]}...")
 ```
 
 ### Key Details
 
-- Topic[2] (`to`) is **32 bytes, left-padded with zeros**. A wallet `0x6ee533...3468` becomes `0x0000000000000000000000006ee5337214d9d943f3a2e3617030df2609833468` in the log. Parse it by taking the last 40 chars.
+- Topic[2] (`to`) is **32 bytes, left-padded with zeros**. A wallet `0xabcd...1234` becomes `0x000000000000000000000000abcd...1234` in the log. Parse it by taking the last 40 chars.
 - Topic[3] (`tokenId`) is also 32 bytes, left-padded with zeros. `int(topics[3], 16)` gives the decimal ID.
 - Some contracts emit additional events alongside Transfer (e.g. `0x53ad88936...` for claim events). Focus on Topic[0] = Transfer signature.
 - Mint events have Topic[1] = `0x0000000000000000000000000000000000000000000000000000000000000000` (zero address = mint from contract).

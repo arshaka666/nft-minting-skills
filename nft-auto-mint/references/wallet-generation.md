@@ -50,9 +50,9 @@ This user maintains 3 wallets for parallel minting:
 
 | # | Address | Role |
 |---|---------|------|
-| 1 | `0xC8dfd49B0ea3b7A1F4a1f40881588DE21c38244c` | Primary (`.env` PRIVATE_KEY) |
-| 2 | `0x6ee5337214d9D943f3A2E3617030Df2609833468` | Secondary |
-| 3 | `0xd2c3fcBB154c7Bf729B2992F83D7168a4763151F` | Tertiary |
+| 1 | `0xprimary...wallet` | Primary (`.env` PRIVATE_KEY) |
+| 2 | `0xabcd...1234` | Secondary |
+| 3 | `0xtertiary...5678` | Tertiary |
 
 > See `references/wallet-addresses.md` for full details.
 

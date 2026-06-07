@@ -14,8 +14,8 @@ Usage:
 SITE_URL = "https://www.ette.world/"
 FOLLOW_ACCOUNT = "ettecorp"
 TWEET_ID = "2063600616941772850"  # tweet to like+RT+comment
-TWITTER_HANDLE = "livcreamn"  # handle WITHOUT @
-WALLET = "0x6ee5337214d9D943f3A2E3617030Df2609833468"
+TWITTER_HANDLE = "your_handle"  # REPLACE — handle WITHOUT @
+WALLET = "0x1234...5678"  # REPLACE WITH YOUR WALLET
 COMMENT_TEXT = "gm @ettecorp 🔥"
 
 # Form selectors — adjust per site

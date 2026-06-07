@@ -4,7 +4,7 @@ Fill a terminal-gate type WL (Ghost Root pattern).
 Sequential prompts: type answer → Enter → next prompt.
 
 Usage:
-  python3 scripts/terminal_gate_filler.py --url https://www.ghost-root.xyz/ --answers '["khafid","livcreamn","https://x.com/gosutoruts/status/12345"]'
+  python3 scripts/terminal_gate_filler.py --url https://www.example-project.xyz/ --answers '["user_name","user_handle","https://x.com/project/status/12345"]'
 """
 import argparse, json, time
 from playwright.sync_api import sync_playwright

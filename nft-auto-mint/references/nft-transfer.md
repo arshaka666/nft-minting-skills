@@ -24,7 +24,7 @@ from eth_account import Account
 from pathlib import Path
 import re
 
-MAIN = Web3.to_checksum_address("0xC8dfd49B0ea3b7A1F4a1f40881588DE21c38244c")
+MAIN = Web3.to_checksum_address("0xprimary...wallet")  # REPLACE
 
 env_text = Path("/root/.hermes/.env").read_text()
 for m in re.finditer(r'PRIVATE_KEY\s*[:=]\s*[\'"]?(0x?[0-9a-fA-F]{64})', env_text):

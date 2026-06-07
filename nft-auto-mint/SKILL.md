@@ -443,7 +443,7 @@ Save to memory: `memory(action='add', target='memory', content=...)`.
 
 ### Switching Active Wallet
 
-Set `PRIVATE_KEY` env var to the desired wallet's private key before minting. The active/default wallet is `0xC8dfd49B0ea3b7A1F4a1f40881588DE21c38244c`.
+Set `PRIVATE_KEY` env var to the desired wallet's private key before minting. The active/default wallet is `0xprimary...wallet` (set via `.env`).
 
 > See `references/wallet-generation.md` for the full procedure.
 

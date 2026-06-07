@@ -4,9 +4,9 @@
 
 | # | Address | Status | Private Key Location |
 |---|---------|--------|---------------------|
-| 1 | `0xC8dfd49B0ea3b7A1F4a1f40881588DE21c38244c` | Primary / Default — always check `.env` for PRIVATE_KEY | `~/.hermes/.env` under `PRIVATE_KEY=` |
-| 2 | `0x6ee5337214d9D943f3A2E3617030Df2609833468` | Secondary — for parallel minting / 1-per-wallet limits | Saved in Hermes memory |
-| 3 | `0xd2c3fcBB154c7Bf729B2992F83D7168a4763151F` | Tertiary — backup | Saved in Hermes memory |
+| 1 | `0xprimary...wallet` | Primary / Default — always check `.env` for PRIVATE_KEY | `~/.hermes/.env` under `PRIVATE_KEY=` |
+| 2 | `0xabcd...1234` | Secondary — for parallel minting / 1-per-wallet limits | Saved in Hermes memory |
+| 3 | `0xtertiary...5678` | Tertiary — backup | Saved in Hermes memory |
 
 ## Usage
 

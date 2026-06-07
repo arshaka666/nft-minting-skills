@@ -134,14 +134,14 @@ def main():
         # 4. Get quote tweet URL
         print(f"\n=== GET TWEET URL ===")
         page.wait_for_timeout(2000)
-        page.goto("https://x.com/livcreamn", wait_until="domcontentloaded", timeout=30000)
+        page.goto(f"https://x.com/{args.handle}", wait_until="domcontentloaded", timeout=30000)
         page.wait_for_timeout(4000)
         
         links = page.locator('a[href*="/status/"]')
         quote_url = ""
         for i in range(min(links.count(), 20)):
             href = links.nth(i).get_attribute("href") or ""
-            if "/status/" in href and "livcreamn" in href.lower():
+            if "/status/" in href and args.handle.lower() in href.lower():
                 quote_url = "https://x.com" + href if href.startswith("/") else href
                 break
         

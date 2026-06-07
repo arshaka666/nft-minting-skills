@@ -29,8 +29,8 @@ Session-specific details for whitelist sites encountered in practice.
 **Token:** GSTR // ETH
 
 **Terminal prompts (in order):**
-1. `NAME:` → user's real name (e.g. "khafid")
-2. `X HANDLE:` → Twitter handle (e.g. "livcreamn" or "@livcreamn")
+1. `NAME:` → user's real name (e.g. "johndoe")
+2. `X HANDLE:` → Twitter handle (e.g. "user_handle" or "@user_handle")
 3. `RT LINK:` → URL of retweet of @gosutoruts pinned post
 
 **Pre-work required:**
@@ -41,7 +41,7 @@ Session-specific details for whitelist sites encountered in practice.
 
 **Verification response:**
 ```
-> SCANNING HANDLE @livcreamn...
+> SCANNING HANDLE @user_handle...
 > CROSS-REFERENCING SIGNAL DATABASE...
 > CHECKING TWEET INTEGRITY...
 > VALIDATING PROOF OF LOYALTY...
@@ -119,8 +119,8 @@ your wallet {wallet_short} is now officially Dumb.
 **Mint Day:** Unknown (WL open)
 
 **Form fields:**
-- `Twitter` — text input (handle without @, e.g. "livcreamn")
-- `EVM Wallet Address` — text input (e.g. "0x6ee5...3468")
+- `Twitter` — text input (handle without @, e.g. "user_handle")
+- `EVM Wallet Address` — text input (e.g. "0x1234...abcd")
 
 **Three X task links (each with a checkbox):**
 1. `Follow ETTE CORP.` → `https://x.com/ettecorp`
