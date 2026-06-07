@@ -1,0 +1,9 @@
+## .hermes
+## .env
+*.pyc
+__pycache__/
+node_modules/
+.DS_Store
+*.enc.json
+wallets.json
+batch-state.json
